@@ -5,10 +5,10 @@ Dashboard Initiative
 For data sources/feeds by the Peeragogy project, a dashboard prototype should be developed in order to provide an overview over the progress of activities, new entries, what has been done/collected so far, indicating what’s currently going on.
 
 # Purpose of the project
-The goal of the project is not so much eventually operate a dashboard for Peeragogy, but to develop the machinery as a white-label, libre-freely licensed, universal, generic solution which then can be applied in any kind of other situations just as well. The focus is on semantic bootstrapping, automation and user interface.
+The goal of the project is not so much to eventually operate a dashboard for Peeragogy, but to develop the machinery as a white-label, libre-freely licensed, universal, generic solution which can then be applied in other situations as well. The focus is on bootstrapping semantics, automated infrastructure and user interface.
 
 # Project URL
-https://peeragogy.org [in lack of something better, Zulip won't do, earlier Peeragogy-Dashboard repo on GitHub probably not good]
+[https://peeragogy.org](https://peeragogy.org)
 
 # Project topics & categories
 Software / Apps / AI / IT
@@ -17,7 +17,7 @@ Software / Apps / AI / IT
 Beta Testing, Critiquing, Curation, Data Organization, Designing, Feedback, Prototyping
 
 # What "roles/personas" are you looking for?
-Designer, Developer [Project Manager is not offered as an option, or maybe called differently, "Organization", "Project"?]
+Designer, Developer, Project Manager
 
 # Help needed headline
 UI/UX designers who want to prototype, data curators, beta testers
@@ -29,16 +29,20 @@ It’s an open invitation and learning exercise/exploration which is supposed to
 ![four squares](https://i.ibb.co/6Jw7R1S/dashboard-project-logo.png)
 
 # Project contact email
-https://hypertext-systems.org/contact.php
+[https://hypertext-systems.org/contact.php](https://hypertext-systems.org/contact.php)
 
 # Project open to
-Sharing Publically [sic]
+Sharing Publicly
 
-How are you currently able to compensate contributors? Looking for volunteers
+# How are you currently able to compensate contributors?
+Looking for volunteers
 
 # Date which this opportunity expires
-2021-01-16 [which is very late, because by then we easily have something/enough implemented, but giving it some time for improvements, unforseen changes/difficulties, and after this nominal, arbitrary expiration/project "end", continue/start another or similar one or check off as done/completed or recognize failure or abandon/cancel]
+2021-01-16
 
 # Anything else you want to add?
-The coordination/progress of the project is discussed in a chat provided by Peeragogy. An earlier overview/landing page exists on https//github.com/Peeragogy/Peeragogy-Dashboard. A more recent proposal is this: https://github.com/Peeragogy/Peeragogy-Dashboard. Other UI preparations/experiments were conducted here: https://gitlab.com/groupware-systems/dashboard and there’s some other related affordances and inspirations. The Peeragogy project has several data sources of its own of varying quality, and that’s planned to get improved in order to be available for testing/experimentation.
+The coordination/progress of the project is discussed in a chat provided by Peeragogy. An earlier overview/landing page exists on [https//github.com/Peeragogy/Peeragogy-Dashboard](https//github.com/Peeragogy/Peeragogy-Dashboard). A more recent proposal is this: [https://github.com/Peeragogy/Peeragogy-Dashboard](https://github.com/Peeragogy/Peeragogy-Dashboard). Other UI preparations/experiments were conducted here: [https://gitlab.com/groupware-systems/dashboard-experimental](https://gitlab.com/groupware-systems/dashboard-experimental) and there’s some other related components and inspirations. The Peeragogy project has several data sources of its own in varying quality, and the plan is to improve some of these so they’ll be available for testing/experimentation.
+
+# License
+Copyright (C) 2020-2021 Stephan Kreutzer. This text is licensed under the [https://www.gnu.org/licenses/agpl-3.0.html](GNU Affero General Public License 3] + any later version and/or under the [https://creativecommons.org/licenses/by-sa/4.0/legalcode](Creative Commons Attribution-ShareAlike 4.0 International).
 
